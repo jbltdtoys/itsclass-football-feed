@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-11-28T15:30:01.014226+00:00",
+  "updated_at_utc": "2026-11-28T23:39:56.681874+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
-      "home": "Ipswich Town",
-      "away": "Aston Villa",
-      "kickoff_utc": "2026-11-28T17:30:00Z",
+      "home": "Everton",
+      "away": "Liverpool",
+      "kickoff_utc": "2026-11-29T12:00:00Z",
       "broadcasters": []
     },
     {
@@ -27,9 +27,9 @@
       "broadcasters": []
     },
     {
-      "home": "Motherwell",
-      "away": "Hibernian",
-      "kickoff_utc": "2026-11-28T17:45:00Z",
+      "home": "Heart of Midlothian",
+      "away": "Celtic",
+      "kickoff_utc": "2026-11-29T15:00:00Z",
       "broadcasters": []
     }
   ]
