@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-11-28T23:39:56.681874+00:00",
+  "updated_at_utc": "2026-11-29T15:31:50.210187+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
-      "home": "Everton",
-      "away": "Liverpool",
-      "kickoff_utc": "2026-11-29T12:00:00Z",
+      "home": "Arsenal",
+      "away": "Manchester City",
+      "kickoff_utc": "2026-11-29T16:30:00Z",
       "broadcasters": []
     },
     {
-      "home": "Swansea City",
-      "away": "Cardiff City",
-      "kickoff_utc": "2026-11-29T12:00:00Z",
+      "home": "Sheffield United",
+      "away": "West Ham United",
+      "kickoff_utc": "2026-12-04T20:00:00Z",
       "broadcasters": []
     },
     {
@@ -27,9 +27,9 @@
       "broadcasters": []
     },
     {
-      "home": "Heart of Midlothian",
-      "away": "Celtic",
-      "kickoff_utc": "2026-11-29T15:00:00Z",
+      "home": "Kilmarnock",
+      "away": "Hibernian",
+      "kickoff_utc": "2026-12-02T19:45:00Z",
       "broadcasters": []
     }
   ]
