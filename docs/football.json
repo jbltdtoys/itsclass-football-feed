@@ -1,35 +1,35 @@
 {
-  "updated_at_utc": "2026-12-04T20:49:04.269790+00:00",
+  "updated_at_utc": "2026-12-05T15:36:24.566117+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "kickoff_utc": "2026-12-05T12:30:00Z",
+      "home": "Nottingham Forest",
+      "away": "Brighton and Hove Albion",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
       "broadcasters": []
     },
     {
-      "home": "Watford",
-      "away": "Millwall",
-      "kickoff_utc": "2026-12-05T12:30:00Z",
+      "home": "Burnley",
+      "away": "Preston North End",
+      "kickoff_utc": "2026-12-06T12:00:00Z",
       "broadcasters": []
     },
     {
-      "home": "Peterborough United",
-      "away": "Oxford United",
-      "kickoff_utc": "2026-12-05T15:00:00Z",
+      "home": "Leicester City",
+      "away": "Sheffield Wednesday",
+      "kickoff_utc": "2026-12-10T20:00:00Z",
       "broadcasters": []
     },
     {
-      "home": "Walsall",
-      "away": "Crawley Town",
-      "kickoff_utc": "2026-12-05T15:00:00Z",
+      "home": "Chesterfield",
+      "away": "Grimsby Town",
+      "kickoff_utc": "2026-12-12T12:30:00Z",
       "broadcasters": []
     },
     {
-      "home": "Celtic",
-      "away": "St Johnstone",
-      "kickoff_utc": "2026-12-05T15:00:00Z",
+      "home": "St Mirren",
+      "away": "Heart of Midlothian",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
       "broadcasters": []
     }
   ]
