@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-05T15:36:24.566117+00:00",
+  "updated_at_utc": "2026-12-06T00:01:55.807116+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
-      "home": "Nottingham Forest",
-      "away": "Brighton and Hove Albion",
-      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "home": "Newcastle United",
+      "away": "Sunderland",
+      "kickoff_utc": "2026-12-06T14:00:00Z",
       "broadcasters": []
     },
     {
@@ -27,9 +27,9 @@
       "broadcasters": []
     },
     {
-      "home": "St Mirren",
-      "away": "Heart of Midlothian",
-      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "kickoff_utc": "2026-12-07T20:00:00Z",
       "broadcasters": []
     }
   ]
