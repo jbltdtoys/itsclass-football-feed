@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-07T00:12:38.036527+00:00",
+  "updated_at_utc": "2026-12-08T18:22:03.795794+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
@@ -27,9 +27,9 @@
       "broadcasters": []
     },
     {
-      "home": "Hibernian",
-      "away": "Rangers",
-      "kickoff_utc": "2026-12-07T20:00:00Z",
+      "home": "Kilmarnock",
+      "away": "Dundee",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
       "broadcasters": []
     }
   ]
