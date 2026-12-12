@@ -1,35 +1,35 @@
 {
-  "updated_at_utc": "2026-12-11T23:27:20.317598+00:00",
+  "updated_at_utc": "2026-12-12T22:08:42.724880+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
-      "home": "Fulham",
-      "away": "Brentford",
-      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "kickoff_utc": "2026-12-13T14:00:00Z",
       "broadcasters": []
     },
     {
-      "home": "Preston North End",
-      "away": "Middlesbrough",
-      "kickoff_utc": "2026-12-12T12:30:00Z",
+      "home": "Lincoln City",
+      "away": "Norwich City",
+      "kickoff_utc": "2026-12-13T14:00:00Z",
       "broadcasters": []
     },
     {
-      "home": "Burton Albion",
-      "away": "Reading",
-      "kickoff_utc": "2026-12-12T12:30:00Z",
+      "home": "Doncaster Rovers",
+      "away": "Oxford United",
+      "kickoff_utc": "2026-12-15T19:45:00Z",
       "broadcasters": []
     },
     {
-      "home": "Chesterfield",
-      "away": "Grimsby Town",
-      "kickoff_utc": "2026-12-12T12:30:00Z",
+      "home": "Colchester United",
+      "away": "Port Vale",
+      "kickoff_utc": "2026-12-15T19:45:00Z",
       "broadcasters": []
     },
     {
-      "home": "Kilmarnock",
-      "away": "Dundee",
-      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "home": "St Johnstone",
+      "away": "Rangers",
+      "kickoff_utc": "2026-12-13T12:00:00Z",
       "broadcasters": []
     }
   ]
