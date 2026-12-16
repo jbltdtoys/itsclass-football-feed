@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-15T01:37:51.222835+00:00",
+  "updated_at_utc": "2026-12-16T02:18:13.133993+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
@@ -15,15 +15,15 @@
       "broadcasters": []
     },
     {
-      "home": "Doncaster Rovers",
-      "away": "Oxford United",
-      "kickoff_utc": "2026-12-15T19:45:00Z",
+      "home": "Cambridge United",
+      "away": "Stevenage",
+      "kickoff_utc": "2026-12-18T19:45:00Z",
       "broadcasters": []
     },
     {
-      "home": "Colchester United",
-      "away": "Port Vale",
-      "kickoff_utc": "2026-12-15T19:45:00Z",
+      "home": "Crewe Alexandra",
+      "away": "Salford City",
+      "kickoff_utc": "2026-12-17T20:00:00Z",
       "broadcasters": []
     },
     {
