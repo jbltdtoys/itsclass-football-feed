@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T12:42:40.424378+00:00",
+  "updated_at_utc": "2026-12-18T21:58:15.303400+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
@@ -9,15 +9,15 @@
       "broadcasters": []
     },
     {
-      "home": "West Bromwich Albion",
-      "away": "Sheffield United",
-      "kickoff_utc": "2026-12-18T20:00:00Z",
+      "home": "Watford",
+      "away": "Bolton Wanderers",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
       "broadcasters": []
     },
     {
-      "home": "Cambridge United",
-      "away": "Stevenage",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
+      "home": "Sheffield Wednesday",
+      "away": "Luton Town",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
       "broadcasters": []
     },
     {
