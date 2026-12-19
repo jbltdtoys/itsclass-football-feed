@@ -1,35 +1,35 @@
 {
-  "updated_at_utc": "2026-12-19T12:02:01.308810+00:00",
+  "updated_at_utc": "2026-12-19T17:01:56.207752+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
-      "home": "Brentford",
-      "away": "Newcastle United",
-      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
       "broadcasters": []
     },
     {
-      "home": "Watford",
-      "away": "Bolton Wanderers",
-      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "kickoff_utc": "2026-12-26T12:30:00Z",
       "broadcasters": []
     },
     {
-      "home": "Sheffield Wednesday",
-      "away": "Luton Town",
-      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "home": "Huddersfield Town",
+      "away": "Blackpool",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
       "broadcasters": []
     },
     {
-      "home": "Northampton Town",
-      "away": "Exeter City",
-      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "home": "Colchester United",
+      "away": "Fleetwood Town",
+      "kickoff_utc": "2026-12-20T13:00:00Z",
       "broadcasters": []
     },
     {
-      "home": "Hibernian",
-      "away": "St Johnstone",
-      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "home": "Aberdeen",
+      "away": "Celtic",
+      "kickoff_utc": "2026-12-20T12:00:00Z",
       "broadcasters": []
     }
   ]
