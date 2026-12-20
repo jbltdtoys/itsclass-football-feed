@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-20T12:12:31.512100+00:00",
+  "updated_at_utc": "2026-12-20T17:21:28.324498+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
-      "home": "Brighton and Hove Albion",
-      "away": "Ipswich Town",
-      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "kickoff_utc": "2026-12-21T20:00:00Z",
       "broadcasters": []
     },
     {
@@ -21,15 +21,15 @@
       "broadcasters": []
     },
     {
-      "home": "Colchester United",
-      "away": "Fleetwood Town",
-      "kickoff_utc": "2026-12-20T13:00:00Z",
+      "home": "Rotherham United",
+      "away": "Rochdale",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
       "broadcasters": []
     },
     {
-      "home": "Rangers",
-      "away": "Heart of Midlothian",
-      "kickoff_utc": "2026-12-20T14:30:00Z",
+      "home": "Celtic",
+      "away": "Motherwell",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
       "broadcasters": []
     }
   ]
