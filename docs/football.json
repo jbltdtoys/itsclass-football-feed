@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T21:15:53.370295+00:00",
+  "updated_at_utc": "2026-12-20T12:12:31.512100+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
@@ -27,9 +27,9 @@
       "broadcasters": []
     },
     {
-      "home": "Aberdeen",
-      "away": "Celtic",
-      "kickoff_utc": "2026-12-20T12:00:00Z",
+      "home": "Rangers",
+      "away": "Heart of Midlothian",
+      "kickoff_utc": "2026-12-20T14:30:00Z",
       "broadcasters": []
     }
   ]
