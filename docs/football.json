@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-21T15:15:14.497559+00:00",
+  "updated_at_utc": "2026-12-22T00:33:31.554496+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "kickoff_utc": "2026-12-21T20:00:00Z",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "kickoff_utc": "2026-12-26T12:30:00Z",
       "broadcasters": []
     },
     {
