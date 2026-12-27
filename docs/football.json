@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T21:48:28.346230+00:00",
+  "updated_at_utc": "2026-12-27T13:13:54.427734+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
@@ -27,9 +27,9 @@
       "broadcasters": []
     },
     {
-      "home": "Heart of Midlothian",
-      "away": "Hibernian",
-      "kickoff_utc": "2026-12-27T12:00:00Z",
+      "home": "Hibernian",
+      "away": "St Mirren",
+      "kickoff_utc": "2026-12-30T19:45:00Z",
       "broadcasters": []
     }
   ]
