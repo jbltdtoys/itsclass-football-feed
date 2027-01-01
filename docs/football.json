@@ -1,29 +1,23 @@
 {
-  "updated_at_utc": "2027-01-01T14:56:06.313788+00:00",
+  "updated_at_utc": "2027-01-01T23:36:07.767502+00:00",
   "season": "2026-2027",
   "fixtures": [
     {
-      "home": "Leeds United",
-      "away": "Everton",
-      "kickoff_utc": "2027-01-01T20:00:00Z",
+      "home": "Brighton and Hove Albion",
+      "away": "Manchester United",
+      "kickoff_utc": "2027-01-02T12:30:00Z",
       "broadcasters": []
     },
     {
-      "home": "Watford",
-      "away": "Queens Park Rangers",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "home": "Plymouth Argyle",
+      "away": "Luton Town",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
       "broadcasters": []
     },
     {
-      "home": "Reading",
-      "away": "Milton Keynes Dons",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "broadcasters": []
-    },
-    {
-      "home": "Rochdale",
-      "away": "Chesterfield",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "home": "Northampton Town",
+      "away": "Bristol Rovers",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
       "broadcasters": []
     },
     {
